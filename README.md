@@ -1,8 +1,8 @@
 # SKYFORGE RINGLINE
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--flight--game-ff9a3d)](https://make.fun/c/best-flight-game-20261220-1200)
-[![license](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
-[![play](https://img.shields.io/badge/play-static%20HTML%2FJS-2ec4b6)](./game/index.html)
+[![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/c/best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/hioraeriska/skyforge-ringline/rank.svg)](https://make.fun/c/best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/hioraeriska/skyforge-ringline/reward.svg)](https://make.fun/c/best-flight-game-20261220-1200)
 
 A chase-view flight game: bank through ring gates over an ember canyon,
 a neon harbor city, a storm sea with a carrier deck, and aurora alpine
